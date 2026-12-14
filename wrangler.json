@@ -6,5 +6,5 @@
     { "custom_domain": true, "pattern": "openapi-mcp.openapisearch.com" }
   ],
   "compatibility_date": "2025-10-14",
-  "observability": { "logs": { "enabled": true } }
+  "observability": { "logs": { "enabled": false } }
 }
